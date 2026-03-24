@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - KAZ CarAI</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0c0e12; color: #f8f9fe; }
+    .header { padding: 24px; border-bottom: 1px solid #22262b; }
+    .header a { color: #67e8f9; text-decoration: none; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; }
+    .container { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
+    h1 { font-size: 36px; font-weight: 700; margin-bottom: 8px; }
+    .date { font-size: 14px; color: #73757a; margin-bottom: 48px; }
+    h2 { font-size: 20px; font-weight: 700; color: #6becfd; margin: 40px 0 16px; }
+    h3 { font-size: 16px; font-weight: 600; margin: 24px 0 12px; }
+    p, li { font-size: 15px; line-height: 1.7; color: #a9abb0; margin-bottom: 12px; }
+    ul { padding-left: 24px; margin-bottom: 16px; }
+    a { color: #6becfd; }
+    strong { color: #f8f9fe; }
+    hr { border: none; border-top: 1px solid #22262b; margin: 48px 0; }
+  </style>
+</head>
+<body>
+  <div class="header"><a href="index.html">KAZ CarAI</a></div>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective Date: March 21, 2026 &middot; Last Updated: March 21, 2026</p>
+
+    <h2>1. Introduction</h2>
+    <p>KAZ CarAI ("we," "our," or "us") is a vehicle diagnostics and AI assistant application. This Privacy Policy describes how we collect, use, store, and protect your personal information when you use our mobile application ("App").</p>
+
+    <h2>2. Data We Collect</h2>
+
+    <h3>2.1 Account Information</h3>
+    <ul>
+      <li>Email address</li>
+      <li>Display name</li>
+      <li>Authentication credentials (securely hashed)</li>
+    </ul>
+
+    <h3>2.2 Vehicle Telemetry Data</h3>
+    <p>Data collected via OBD-II (On-Board Diagnostics) adapter connected over Bluetooth Low Energy (BLE):</p>
+    <ul>
+      <li>Engine RPM</li>
+      <li>Vehicle speed</li>
+      <li>Coolant temperature</li>
+      <li>Fuel level</li>
+      <li>Battery voltage</li>
+      <li>Diagnostic Trouble Codes (DTCs)</li>
+    </ul>
+
+    <h3>2.3 Voice Recordings</h3>
+    <ul>
+      <li>Voice command recordings sent to our backend for processing</li>
+      <li>Transcriptions of voice queries</li>
+      <li>AI-generated responses</li>
+    </ul>
+
+    <h3>2.4 Connected Vehicle Data (Smartcar)</h3>
+    <p>If you connect your vehicle via the Smartcar API, we may access:</p>
+    <ul>
+      <li>Vehicle make, model, year, and VIN</li>
+      <li>Fuel level or battery charge status</li>
+      <li>Odometer reading</li>
+      <li>Tire pressure</li>
+      <li>Engine oil life</li>
+    </ul>
+    <p>You authorize this access through Smartcar's secure OAuth flow. You can revoke access at any time through your vehicle manufacturer's app or the Smartcar dashboard.</p>
+
+    <h3>2.5 Device Information</h3>
+    <ul>
+      <li>Device type and operating system version</li>
+      <li>Bluetooth adapter state</li>
+      <li>App version</li>
+    </ul>
+
+    <h2>3. How We Use Your Data</h2>
+    <ul>
+      <li><strong>Vehicle Diagnostics:</strong> Display real-time telemetry from your OBD-II adapter or connected vehicle</li>
+      <li><strong>AI Assistant:</strong> Process voice queries to provide vehicle-specific insights</li>
+      <li><strong>CarPlay/Android Auto:</strong> Display telemetry data on your vehicle's head unit</li>
+      <li><strong>Account Management:</strong> Authenticate users and manage vehicle profiles</li>
+    </ul>
+
+    <h2>4. Bluetooth (BLE) Usage</h2>
+    <p>We use Bluetooth Low Energy <strong>exclusively</strong> for communication with OBD-II diagnostic adapters. We do not:</p>
+    <ul>
+      <li>Scan for or connect to non-OBD devices</li>
+      <li>Use Bluetooth for location tracking</li>
+      <li>Share Bluetooth data with third parties</li>
+      <li>Run BLE scans in the background</li>
+    </ul>
+
+    <h2>5. Data Storage and Security</h2>
+    <ul>
+      <li>All data is stored in <strong>Supabase</strong> (PostgreSQL) with encryption at rest</li>
+      <li>Data in transit is encrypted via TLS 1.2+</li>
+      <li>Authentication tokens are stored securely on-device using platform-native secure storage</li>
+      <li>Voice recordings are processed in real-time and not permanently stored on our servers</li>
+    </ul>
+
+    <h2>6. Data Retention</h2>
+    <ul>
+      <li><strong>Telemetry data:</strong> Retained for the duration of your account</li>
+      <li><strong>Voice recordings:</strong> Processed in real-time and not permanently stored</li>
+      <li><strong>Account data:</strong> Retained until account deletion</li>
+    </ul>
+
+    <h2>7. Your Rights</h2>
+
+    <h3>7.1 Access and Portability</h3>
+    <p>You may request a copy of your personal data at any time.</p>
+
+    <h3>7.2 Deletion</h3>
+    <p>You can delete your account and all associated data through:</p>
+    <ul>
+      <li><strong>App:</strong> Profile &gt; Delete Account</li>
+      <li><strong>Email:</strong> Contact us at <a href="mailto:privacy@kazcarai.com">privacy@kazcarai.com</a></li>
+    </ul>
+
+    <h3>7.3 Correction</h3>
+    <p>You may update your account information through the App's profile settings.</p>
+
+    <h2>8. GDPR Compliance</h2>
+    <p>For users in the European Economic Area (EEA):</p>
+    <ul>
+      <li><strong>Legal Basis:</strong> We process data based on your consent (account creation) and legitimate interest (vehicle diagnostics)</li>
+      <li><strong>Data Controller:</strong> KAZ CarAI</li>
+      <li><strong>Right to Object:</strong> You may object to data processing at any time</li>
+      <li><strong>Right to Erasure:</strong> You may request complete deletion of your data</li>
+      <li><strong>Data Portability:</strong> You may request your data in a machine-readable format</li>
+      <li><strong>Supervisory Authority:</strong> You have the right to lodge a complaint with your local data protection authority</li>
+    </ul>
+
+    <h2>9. Third-Party Services</h2>
+    <ul>
+      <li><strong>Supabase:</strong> Database and authentication (<a href="https://supabase.com/privacy">Supabase Privacy Policy</a>)</li>
+      <li><strong>Smartcar:</strong> Connected vehicle API (<a href="https://smartcar.com/privacy">Smartcar Privacy Policy</a>)</li>
+      <li><strong>Expo/EAS:</strong> App build and distribution infrastructure</li>
+      <li><strong>Apple CarPlay / Android Auto:</strong> In-vehicle display (data stays on-device)</li>
+    </ul>
+
+    <h2>10. Children's Privacy</h2>
+    <p>KAZ CarAI is not intended for use by individuals under the age of 16. We do not knowingly collect personal data from children.</p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes through the App or via email.</p>
+
+    <h2>12. Contact Us</h2>
+    <p>For privacy-related inquiries:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:privacy@kazcarai.com">privacy@kazcarai.com</a></li>
+    </ul>
+  </div>
+</body>
+</html>
